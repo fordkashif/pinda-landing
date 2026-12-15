@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" preserveAspectRatio="none">
+<defs>
+<filter id="p" x="-6%" y="-6%" width="112%" height="112%">
+<feTurbulence type="fractalNoise" baseFrequency="0.03 0.025" numOctaves="2" seed="7" result="w"/>
+<feDisplacementMap in="SourceGraphic" in2="w" scale="22" result="s"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.25" numOctaves="3" seed="3" result="w2"/>
+<feDisplacementMap in="s" in2="w2" scale="18"/>
+</filter>
+<radialGradient id="g" cx=".38" cy=".3" r=".95"><stop offset="0" stop-color="#46CBD7"/><stop offset=".55" stop-color="#24A6B6"/><stop offset="1" stop-color="#127C8C"/></radialGradient>
+<filter id="tx" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.3" numOctaves="3" seed="5"/><feColorMatrix values="0 0 0 0 0.02  0 0 0 0 0.25  0 0 0 0 0.3  0 0 0 1.1 -.45"/></filter>
+</defs>
+<g filter="url(#p)"><rect x="24" y="-40" width="552" height="436" fill="url(#g)"/><rect x="24" y="-40" width="552" height="436" filter="url(#tx)"/></g>
+</svg>

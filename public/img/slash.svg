@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220">
+<defs>
+<filter id="d" x="-5%" y="-30%" width="110%" height="160%">
+<feTurbulence type="fractalNoise" baseFrequency="0.006 0.05" numOctaves="3" seed="4" result="w"/>
+<feDisplacementMap in="SourceGraphic" in2="w" scale="70" result="s"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.004 0.6" numOctaves="2" seed="9" result="st"/>
+<feColorMatrix in="st" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -10 6.6" result="m"/>
+<feComposite in="s" in2="m" operator="in" result="c"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.5" numOctaves="1" seed="2" result="sp"/>
+<feColorMatrix in="sp" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -14 9.6" result="spm"/>
+<feComposite in="c" in2="spm" operator="in"/>
+</filter>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#E2782A" stop-opacity="0"/><stop offset=".18" stop-color="#E2782A"/><stop offset=".7" stop-color="#F08A2E"/><stop offset="1" stop-color="#E2782A" stop-opacity=".2"/></linearGradient>
+</defs>
+<path d="M30 130 C220 70 520 60 870 40 L880 120 C560 140 260 170 40 190 Z" fill="url(#g)" filter="url(#d)"/>
+</svg>
