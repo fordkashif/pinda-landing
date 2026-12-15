@@ -319,5 +319,6 @@ form.f{position:relative;isolation:isolate;color:var(--ink);--ink:#0B2A35;rotate
 .ft .big span{color:#1A4B59}
 .ft .bar{position:relative;z-index:3;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;padding:18px 0 26px;font-stretch:80%;font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:12px;color:rgba(207,227,232,.7);border-top:2px solid rgba(246,232,204,.12)}
 .ft .bar .h{font-family:H,cursive;font-weight:700;text-transform:none;letter-spacing:0;font-size:22px;color:var(--orange)}
+.ft .bar a{color:var(--teal);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .25s}.ft .bar a:hover{border-color:var(--teal)}
 .ft .rain{position:absolute;right:clamp(20px,4vw,60px);top:0;z-index:3;font-size:22px;color:var(--teal);transform:rotate(-4deg)}
 @media(max-width:900px){.ft .top{grid-template-columns:1fr 1fr}.ft .top>div:first-child{grid-column:1/-1}.ft .rain{display:none}}
