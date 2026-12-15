@@ -12,7 +12,7 @@ type Enquiry = {
   website?: unknown; // honeypot
 };
 
-const PRODUCTS = ["Raw peanuts", "Raw cashews", "Roasted peanuts", "Roasted cashews"];
+const PRODUCTS = ["Raw peanuts", "Raw cashews", "Roasted and flavoured", "Mixed nuts"];
 
 const clean = (v: unknown, max = 200) =>
   typeof v === "string" ? v.replace(/[\r\n\t]+/g, " ").trim().slice(0, max) : "";
